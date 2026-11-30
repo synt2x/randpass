@@ -108,7 +108,7 @@ Examples of exit code `2`: `randpass 3`, `randpass --pin 3`, `randpass --count 0
 - 🧠 passwords are printed to stdout and are never written to disk;
 - 📚 each passphrase word adds 8 bits of entropy (`log2(256)`).
 
-For a 20-character password with all four classes the search space is about 119 bits. A 6-digit PIN is convenient, not strong — use it only where a PIN is required.
+For a 20-character password with all four classes the search space is about 128 bits. A 6-digit PIN is convenient, not strong — use it only where a PIN is required.
 
 ## 🧰 Development
 
