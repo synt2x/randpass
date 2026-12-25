@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/synt2x/randpass/actions/workflows/ci.yml/badge.svg)](https://github.com/synt2x/randpass/actions/workflows/ci.yml)
 
-**English** · [Русский](README.ru.md)
 
 🔐 A tiny CLI that generates strong random passwords, numeric PINs and memorable passphrases. It uses Python's `secrets` module — never `random` — and has **zero dependencies**.
 
